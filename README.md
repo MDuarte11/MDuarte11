@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Marco 👋
 
-<!--
-**MDuarte11/MDuarte11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer from the Douro region in Portugal. Spent 7 years at the same
+company, growing from intern to Lead, before going freelance in 2026 to
+co-found an AI-first SaaS.
 
-Here are some ideas to get you started:
+**Currently:**
+- 🚀 Co-founding an AI-first SaaS (stealth-ish, ask me about it)
+- 💻 Freelancing for a long-standing client (mobile + web)
+- 🏡 Running a small guesthouse in the Douro with family, on the side
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I work with:**
+Mobile (Swift, Kotlin) · Full-stack JS (React, Node, TypeScript) ·
+AWS, Docker, CI/CD · Increasingly: AI integration and tooling
+
+I lean frontend because I enjoy seeing features come to life visually,
+but I'll happily ship whatever the product needs. Most of my work lives
+in private repos — the best place to find me is on
+[LinkedIn](https://linkedin.com/in/marcopduarte11).
